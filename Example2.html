@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        alert("Sairaamm!!!")
+        let m1 = 85; let m2 = 90; let total = m1 + m2;
+        console.log("total marks: ", total);
+
+    </script>
+</head>
+
+<body>
+    <h2>Simple calculator</h2>
+    <input type="text" id="klu">
+    <button onclick="calculate()">=</button>
+    <button onclick="clearDisplay()">clear</button>
+    <div id="result" style="margin-top: 10px; font-size: 18px; font-weight: bold; color: blue   ;"></div>
+    <script>
+        function calculate() {
+            try {
+                const expr = document.getElementById('klu').value;
+                const ans = eval(expr);
+                document.getElementById('result').innerText = "Answer: " + ans;
+            } catch {
+                document.getElementById('klu').value = 'Error';
+            }
+        }
+        function clearDisplay() {
+            document.getElementById('klu').value = '';
+        }
+    </script>
+</body>
+
+</html>

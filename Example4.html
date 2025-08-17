@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Two-Number Calculator</title>
+  <style>
+    button {
+      width: 50px;           /* Width of the circle */
+      height: 50px;          /* Height of the circle */
+      border-radius: 50%;    /* Makes it perfectly round */
+      font-size: 30px;       /* Size of the text inside */
+      border: 2px solid #333;
+      background-color:rgb(18, 18, 24);
+      cursor: pointer;
+      color: red;
+      text-align: center;
+    }
+    p{
+      color:greenyellow;
+    }
+
+    button:hover {
+      background-color: #ddd; /* Hover effect */
+    }
+    body{
+      background-color: blue;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<h2>Simple Calculator</h2>
+
+Number 1: <input type="text" id="num1"><br><br>
+Number 2: <input type="text" id="num2"><br><br>
+
+<button onclick="calculate('+')">+</button>
+<button onclick="calculate('-')">-</button>
+<button onclick="calculate('*')">*</button>
+<button onclick="calculate('/')">/</button>
+
+<p>Result: <span id="result"></span></p>
+
+<!-- Link to external JS file -->
+<script src="Example5.js"></script>
+
+</body>
+</html>
